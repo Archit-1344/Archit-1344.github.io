@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MyShop | Gamer Store</title>
+
+   
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Oxanium:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0b0f19;
+            color: #e6e6e6;
+            font-family: 'Oxanium', cursive;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(90deg, #090a15, #14162e);
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #7c4dff;
+        }
+
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 28px;
+            color: #7c4dff;
+            text-shadow: 0 0 12px #7c4dff;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 16px;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        nav a:hover {
+            color: #00ff9c;
+        }
+
+        /* HERO */
+        .hero {
+            background:
+                linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.95)),
+                url("https://images.unsplash.com/photo-1542751371-adc38448a05e");
+            background-size: cover;
+            background-position: center;
+            height: 380px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 40px;
+            color: #00ff9c;
+            text-shadow: 0 0 18px #00ff9c;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            color: #ccc;
+            font-size: 18px;
+        }
+
+        /* SECTION TITLE */
+        .section-title {
+            text-align: center;
+            margin: 40px 0 20px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 30px;
+            color: #7c4dff;
+            text-shadow: 0 0 12px #7c4dff;
+            letter-spacing: 2px;
+        }
+
+        /* PRODUCTS */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            padding: 0 40px 40px;
+        }
+
+        .product {
+            background-color: #111322;
+            border-radius: 10px;
+            border: 1px solid #1f235a;
+            box-shadow: 0 0 18px rgba(124,77,255,0.25);
+            transition: transform 0.3s, box-shadow 0.3s;
+            overflow: hidden;
+        }
+
+        .product:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 0 28px #7c4dff;
+        }
+
+        .product img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .product-info h3 {
+            font-family: 'Orbitron', sans-serif;
+            margin-bottom: 8px;
+            color: #ffffff;
+        }
+
+        .product-info p {
+            font-size: 14px;
+            color: #b0b0b0;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-size: 18px;
+            color: #00ff9c;
+            margin-bottom: 12px;
+            font-weight: bold;
+        }
+
+        .product-info button {
+            font-family: 'Orbitron', sans-serif;
+            background: linear-gradient(90deg, #7c4dff, #00ff9c);
+            color: #000;
+            border: none;
+            padding: 10px 22px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+            box-shadow: 0 0 18px rgba(0,255,156,0.6);
+        }
+
+        .product-info button:hover {
+            box-shadow: 0 0 28px #00ff9c;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #090a15;
+            color: #aaa;
+            text-align: center;
+            padding: 15px;
+            border-top: 2px solid #7c4dff;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+            }
+            nav {
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1><img src="shopping-icons-web-applications-sale-icons-shopping-icons-design.png" height="165px" width="165px"></h1>
+    <center><h1 Style="color:#00ff6a">Gamer's Mart</h1></center>
+    <nav>
+        <a href="task.html">Home</a>
+        <a href="task2.html">Shop</a>
+        <a href="task3.html">Cart</a>
+        <a href="task4.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Welcome To The Land Of Gamers</h2>
+        <p>Elite gaming gear for Elite Players</p>
+    </div>
+</section>
+
+<h2 class="section-title">Gaming Gear & Accessories</h2>
+
+<section class="products">
+
+    <div class="product">
+        <img src="head.png">
+        <div class="product-info">
+            <h3>Pro Gaming Headset</h3>
+            <p>Immersive surround sound.</p>
+            <div class="price">₹1,999</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product">
+        <img src="mouse.png">
+        <div class="product-info">
+            <h3>RGB Gaming Mouse</h3>
+            <p>High precision esports mouse.</p>
+            <div class="price">₹899</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product">
+        <img src="key.png">
+        <div class="product-info">
+            <h3> RGB Keyboard</h3>
+            <p>Clicky keys with RGB glow.</p>
+            <div class="price">₹3,499</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product">
+        <img src="mic.png">
+        <div class="product-info">
+            <h3>Streamer Mic & Camera</h3>
+            <p>Perfect for live streaming.</p>
+            <div class="price">₹1,299</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+<div class="product">
+            <img src="speaker.png" alt="Product">
+            <div class="product-info">
+                <h3>Bluetooth Speaker</h3>
+                <p>Portable speaker with powerful sound.</p>
+                <div class="price">₹1,499</div>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+
+     <div class="product">
+            <img src="ear.png" alt="Product">
+            <div class="product-info">
+                <h3>Earbuds</h3>
+                <p>sonic class experience </p>
+                <div class="price">₹1,299</div>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+
+     <div class="product">
+            <img src="dis.png" alt="Product">
+            <div class="product-info">
+                <h3>Curve Display Monitor</h3>
+                <p>Enchanting Display. Feast for eyes</p>
+                <div class="price">₹1,299</div>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+
+ <div class="product">
+            <img src="watch.png" alt="Product">
+            <div class="product-info">
+                <h3>Smart Watch</h3>
+                <p>Fitness tracking and notifications.</p>
+                <div class="price">₹2,999</div>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 GamerMart| Gamer Store| Archit Shrivastava | Cse 14 |2025b01011344 |</p>
+</footer>
+
+</body>
+</html>
